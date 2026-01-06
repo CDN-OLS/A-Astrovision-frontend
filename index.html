@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AstroVision</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔮 AstroVision</h1>
+
+<form id="astroForm">
+    <input id="name" placeholder="Name" required>
+    <input type="date" id="dob" required>
+    <input type="time" id="time" required>
+    <select id="city">
+        <option>Delhi</option>
+        <option>Mumbai</option>
+        <option>Jaipur</option>
+        <option>Kolkata</option>
+    </select>
+    <button>Generate Kundli</button>
+</form>
+
+<div id="result"></div>
+<button id="pdfBtn" style="display:none;">Download PDF</button>
+
+<script src="script.js"></script>
+</body>
+</html>
